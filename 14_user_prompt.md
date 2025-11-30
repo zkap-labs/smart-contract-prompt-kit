@@ -1,0 +1,3 @@
+<user_prompt>
+{user_prompt}
+</user_prompt>
